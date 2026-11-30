@@ -1,4 +1,288 @@
 #EXTM3U
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/baae5840cf8cfd60d1bd93565e00ff59.png" tvg-name="ANTV" ,ANTV
+http://013tv.com:8080/F24657/f44540b5/165072
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ce86013bab079cc94d323717c9006e24.png" tvg-name="Indosiar" ,Indosiar
+http://013tv.com:8080/F24657/f44540b5/162138
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/773dea02b1aba8f709c668ca2ae43e1c.png" tvg-name="INews" ,INews
+http://013tv.com:8080/F24657/f44540b5/157579
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-10/6dca0f82c0415242463eab39b28fd715.png" tvg-name="Kompas TV" ,Kompas TV
+http://013tv.com:8080/F24657/f44540b5/165060
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/0d6aa1d2981e77a4613a82f086c66e6f.png" tvg-name="Metro TV" ,Metro TV
+http://013tv.com:8080/F24657/f44540b5/165059
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/b7918790d6ed6e4084150c40fd836251.png" tvg-name="MNC Sports" ,MNC Sports
+http://013tv.com:8080/F24657/f44540b5/157589
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/a69bff38e05e469908d7e8190e1184eb.png" tvg-name="MNC Sports 2" ,MNC Sports 2
+http://013tv.com:8080/F24657/f44540b5/298548
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/12cf417a2f27f6bd0cdc7e212859dfe1.png" tvg-name="MNC TV" ,MNC TV
+http://013tv.com:8080/F24657/f44540b5/165054
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/e7f70e39cc40ff59938530edbd768d4f.png" tvg-name="Moji" ,Moji
+http://013tv.com:8080/F24657/f44540b5/298550
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/c663544b47ae275f4dd77540e62e0ef4.png" tvg-name="RCTI" ,RCTI
+http://013tv.com:8080/F24657/f44540b5/157591
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/127dd049bd05a9d07b266c1d8883ca8b.png" tvg-name="SCTV" ,SCTV
+http://013tv.com:8080/F24657/f44540b5/162141
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-10/0994a7413bfc1f57f5c00a777a8b2a34.png" tvg-name="Trans 7" ,Trans 7
+http://013tv.com:8080/F24657/f44540b5/162502
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/924d40ca9187329b206629697e2cfeb4.png" tvg-name="Trans TV" ,Trans TV
+http://013tv.com:8080/F24657/f44540b5/162503
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-10/1ff4e1118db486e897f955e9733419e2.png" tvg-name="TVOne" ,TVOne
+http://013tv.com:8080/F24657/f44540b5/266808
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/aace6b866a640045edacb67fe95b4435.png" tvg-name="Vision Prime" ,Vision Prime
+http://013tv.com:8080/F24657/f44540b5/197958
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/2b58230b601a563bb26eb0e8adc69e5d.png" tvg-name="IMC" ,IMC
+http://013tv.com:8080/F24657/f44540b5/264769
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-05/5a76ac7edb1f8be80763f61c5b1bd16f.png" tvg-name="Jogja Istimewa TV" ,Jogja Istimewa TV
+http://013tv.com:8080/F24657/f44540b5/307052
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ce1fbaa72fd9c4f2b3095b33fc9fe696.png" tvg-name="K+" ,K+
+http://013tv.com:8080/F24657/f44540b5/197969
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/32bd23bf3ba1d1f2e4f55a42a928169e.png" tvg-name="Arirang" ,Arirang
+http://013tv.com:8080/F24657/f44540b5/247447
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/d42340681fd197b2cdbc8697ddacd03b.png" tvg-name="Ashiil TV" ,Ashiil TV
+http://013tv.com:8080/F24657/f44540b5/306451
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/3c8d63e4a3d5b6c065651caf9a8cde50.png" tvg-name="AXN" ,AXN
+http://013tv.com:8080/F24657/f44540b5/165079
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/5e1f1850a8202cc1ef4f60c2a0e8acd3.png" tvg-name="Baby TV" ,Baby TV
+http://013tv.com:8080/F24657/f44540b5/157605
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/8665e7afb44b5a32eb3b9e0fa2b9b12f.png" tvg-name="Bali TV" ,Bali TV
+http://013tv.com:8080/F24657/f44540b5/197962
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-10/2a775aaea195c8c104012a3f1823d059.jpeg" tvg-name="Balikpapan TV" ,Balikpapan TV
+http://013tv.com:8080/F24657/f44540b5/166409
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/425c62827170957e85a34b7e7563869c.png" tvg-name="Bandung TV" ,Bandung TV
+http://013tv.com:8080/F24657/f44540b5/166416
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/6f66017709d5d2bd93d4dd0e028a7e80.png" tvg-name="BBC Earth" ,BBC Earth
+http://013tv.com:8080/F24657/f44540b5/165106
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="BBC Lifestyle" ,BBC Lifestyle
+http://013tv.com:8080/F24657/f44540b5/264747
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-02/60151b52e1e8004606612eeb01f3fbde.png" tvg-name="beIN Sports 1" ,beIN Sports 1
+http://013tv.com:8080/F24657/f44540b5/295289
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-02/6f82a20e6cb25273d24618f5a8c98458.png" tvg-name="beIN Sports 3" ,beIN Sports 3
+http://013tv.com:8080/F24657/f44540b5/306458
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/c160471d97eadb4d67e82e6915754e96.png" tvg-name="Bioskop Indonesia" ,Bioskop Indonesia
+http://013tv.com:8080/F24657/f44540b5/264801
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/780b9b284a9a6eef24c46a6a1b64f894.png" tvg-name="Bloomberg TV" ,Bloomberg TV
+http://013tv.com:8080/F24657/f44540b5/157599
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-10/bd019732db2be6aed863964f280e1d0c.svg" tvg-name="BTV/Berita Satu" ,BTV/Berita Satu
+http://013tv.com:8080/F24657/f44540b5/162513
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/bbdc8a56aca2bffb311728507a93f75f.png" tvg-name="Cartoon Network EN" ,Cartoon Network EN
+http://013tv.com:8080/F24657/f44540b5/157593
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="Cartoon Network ID" ,Cartoon Network ID
+http://013tv.com:8080/F24657/f44540b5/306459
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/03722835968ebf5a812fcb4ad2d041dc.png" tvg-name="Celestial Movies" ,Celestial Movies
+http://013tv.com:8080/F24657/f44540b5/165065
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/8bfe173c57ec17bf46e0f6ba975deb8a.png" tvg-name="CGTN" ,CGTN
+http://013tv.com:8080/F24657/f44540b5/298510
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/493aaa3003ce5a94d1bcfa27cf5eedb2.png" tvg-name="CGTN Documentary" ,CGTN Documentary
+http://013tv.com:8080/F24657/f44540b5/298511
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/ef1ee75b73bdfcb0056cd605e00a2bca.png" tvg-name="Channel News Asia" ,Channel News Asia
+http://013tv.com:8080/F24657/f44540b5/157602
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="Chinese Drama" ,Chinese Drama
+http://013tv.com:8080/F24657/f44540b5/298516
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/67979916a84e98b9942945379c1e648b.png" tvg-name="CinemaWorld" ,CinemaWorld
+http://013tv.com:8080/F24657/f44540b5/165082
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/42d29b03357fec1753cf970323f02e04.png" tvg-name="Cinemax" ,Cinemax
+http://013tv.com:8080/F24657/f44540b5/197964
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/f3002848368f2982b1a30e82f1842917.png" tvg-name="Citra Drama" ,Citra Drama
+http://013tv.com:8080/F24657/f44540b5/264748
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/4415ae88fbabaa7f388eaa7dead5e038.png" tvg-name="CNBC Indonesia" ,CNBC Indonesia
+http://013tv.com:8080/F24657/f44540b5/165062
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/8d73d72ec854dfe8a9c9865555bb9728.png" tvg-name="CNN Indonesia" ,CNN Indonesia
+http://013tv.com:8080/F24657/f44540b5/162137
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-09/01cc51b112da6bcf045df6318e213693.png" tvg-name="Crime+ Investigation" ,Crime+ Investigation
+http://013tv.com:8080/F24657/f44540b5/165052
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/346b56a716927612398ba160e78effd0.png" tvg-name="Da Ai TV" ,Da Ai TV
+http://013tv.com:8080/F24657/f44540b5/165061
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-08/1ca3bb63c75eac4b67c64e56c9ffca09.png" tvg-name="Dhamma TV" ,Dhamma TV
+http://013tv.com:8080/F24657/f44540b5/304026
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="Dhoho TV" ,Dhoho TV
+http://013tv.com:8080/F24657/f44540b5/307053
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/e758a48ee4c9f4f226cf65764e549299.png" tvg-name="Discovery Asia" ,Discovery Asia
+http://013tv.com:8080/F24657/f44540b5/197968
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/7dcbeab064ba8b1eefb6115fc283aaeb.png" tvg-name="Disney Junior" ,Disney Junior
+http://013tv.com:8080/F24657/f44540b5/162511
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="dTVi" ,dTVi
+http://013tv.com:8080/F24657/f44540b5/307915
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/848ef5f24db25a9bd1d39c675aa0dc80.png" tvg-name="Dunia Anak" ,Dunia Anak
+http://013tv.com:8080/F24657/f44540b5/264753
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/aae56ad9266b920e324b5de943da25ae.png" tvg-name="Ent" ,Ent
+http://013tv.com:8080/F24657/f44540b5/157581
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="ETV BIOSKOP 01" ,ETV BIOSKOP 01
+http://013tv.com:8080/F24657/f44540b5/298526
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="ETV BIOSKOP 02" ,ETV BIOSKOP 02
+http://013tv.com:8080/F24657/f44540b5/298513
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="ETV BIOSKOP 03" ,ETV BIOSKOP 03
+http://013tv.com:8080/F24657/f44540b5/298514
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="ETV BIOSKOP 04" ,ETV BIOSKOP 04
+http://013tv.com:8080/F24657/f44540b5/298529
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-05/4c853008f5a94216b46c111232a08064.png" tvg-name="EWTN Asia Pacific" ,EWTN Asia Pacific
+http://013tv.com:8080/F24657/f44540b5/307054
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="Ficom Channel" ,Ficom Channel
+http://013tv.com:8080/F24657/f44540b5/307050
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="FLIK" ,FLIK
+http://013tv.com:8080/F24657/f44540b5/165095
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/dddbae34f8fafd015e5221a02075ad19.png" tvg-name="Galaxy" ,Galaxy
+http://013tv.com:8080/F24657/f44540b5/264773
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/3a174e88de5f3dad328641d7d7524b25.png" tvg-name="Galaxy Premium" ,Galaxy Premium
+http://013tv.com:8080/F24657/f44540b5/264774
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/2498aa1ffc66cf53f77c63b77a787d3a.png" tvg-name="GTV" ,GTV
+http://013tv.com:8080/F24657/f44540b5/157578
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="HBO" ,HBO
+http://013tv.com:8080/F24657/f44540b5/306484
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/0ccfe41056aa7d1274f1fc80abe17ea3.png" tvg-name="HBO 1080" ,HBO 1080
+http://013tv.com:8080/F24657/f44540b5/197972
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/43c918deb93b6cb276bc97bc3316d66a.png" tvg-name="HBO Family 1080" ,HBO Family 1080
+http://013tv.com:8080/F24657/f44540b5/197055
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="HBO Hits" ,HBO Hits
+http://013tv.com:8080/F24657/f44540b5/306486
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/00e312e6e408859a759d2cb679bf2f28.png" tvg-name="HBO Hits 1080" ,HBO Hits 1080
+http://013tv.com:8080/F24657/f44540b5/196480
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="HBO Signature" ,HBO Signature
+http://013tv.com:8080/F24657/f44540b5/306483
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/cbfaa9907820b6dbfc30fe48ae8bf3b8.png" tvg-name="HGTV" ,HGTV
+http://013tv.com:8080/F24657/f44540b5/298535
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="Hope Channel" ,Hope Channel
+http://013tv.com:8080/F24657/f44540b5/264798
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/1470dba88dbd7fa85ae09b801fee6fc9.png" tvg-name="Horee!" ,Horee!
+http://013tv.com:8080/F24657/f44540b5/264750
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/ccc0ed5631ee9e4dbde438fbcbbe0277.png" tvg-name="I AM Channel" ,I AM Channel
+http://013tv.com:8080/F24657/f44540b5/287423
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/e4e8232626085a26b9c146aea7235215.png" tvg-name="Love Nature" ,Love Nature
+http://013tv.com:8080/F24657/f44540b5/157592
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="Madu TV" ,Madu TV
+http://013tv.com:8080/F24657/f44540b5/307071
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="MNC Entertainment" ,MNC Entertainment
+http://013tv.com:8080/F24657/f44540b5/309936
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="MNC Muslim" ,MNC Muslim
+http://013tv.com:8080/F24657/f44540b5/309935
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" tvg-name="MQTV" ,MQTV
+http://013tv.com:8080/F24657/f44540b5/298551
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/291c3c364ac79b346426329acea392dd.png" tvg-name="MTA 7 Asia" ,MTA 7 Asia
+http://013tv.com:8080/F24657/f44540b5/162522
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/c55ff05370aeab02fdde282cdb7e6105.png" tvg-name="Music TV" ,Music TV
+http://013tv.com:8080/F24657/f44540b5/165108
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-02/53599b1678f8c7bc55b5a727d13bf0e1.png" tvg-name="Nabawi TV" ,Nabawi TV
+http://013tv.com:8080/F24657/f44540b5/306469
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/0160f1fd2c3e9fd3a0d3338465d9b92f.png" tvg-name="Nat Geo Wild" ,Nat Geo Wild
+http://013tv.com:8080/F24657/f44540b5/197967
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/640140bd2fc894332ef6c9f4fef9fd36.png" tvg-name="NBA TV" ,NBA TV
+http://013tv.com:8080/F24657/f44540b5/298558
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/708e6db12bbe5bfc95557e44f72ab6a0.png" tvg-name="Net" ,Net
+http://013tv.com:8080/F24657/f44540b5/80292
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/355fc0dc73253b7e89db48bfadbb2807.png" tvg-name="NHK World" ,NHK World
+http://013tv.com:8080/F24657/f44540b5/298560
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/c407878e19cad2a98a707210492d0f4c.png" tvg-name="Nick Jr" ,Nick Jr
+http://013tv.com:8080/F24657/f44540b5/165107
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/e1dd8b2c9477e9c047fc597e8835eebb.png" tvg-name="nickelodeon" ,nickelodeon
+http://013tv.com:8080/F24657/f44540b5/162510
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/57916d34f1de029dc3287fae59b7ceb8.png" tvg-name="Nusantara TV" ,Nusantara TV
+http://013tv.com:8080/F24657/f44540b5/166410
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-10/3eab9934cb20ef8a82b2e1fc3c09aaf8.png" tvg-name="Radar Cirebon TV" ,Radar Cirebon TV
+http://013tv.com:8080/F24657/f44540b5/300662
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/72d376f51855e885d4d094d6f697324e.png" tvg-name="Rock Action" ,Rock Action
+http://013tv.com:8080/F24657/f44540b5/298490
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/9a6cf4f6391f4d39f34c0a04a208e4c1.png" tvg-name="Rock Entertaiment" ,Rock Entertaiment
+http://013tv.com:8080/F24657/f44540b5/298565
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-05/d1d31ef77c60f810da63fe78cc41c0df.png" tvg-name="Sakti TV" ,Sakti TV
+http://013tv.com:8080/F24657/f44540b5/307069
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/da2ecbcb1534e2e02105084ca71466ad.png" tvg-name="Smithsonian Channel" ,Smithsonian Channel
+http://013tv.com:8080/F24657/f44540b5/264767
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-07/f19773eff583e3d56a966e2e9ec6f586.png" tvg-name="Soccer Channel" ,Soccer Channel
+http://013tv.com:8080/F24657/f44540b5/165066
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-08/55fe27237a255968a16a4b1073bdfb5f.png" tvg-name="SportStars 2" ,SportStars 2
+http://013tv.com:8080/F24657/f44540b5/304861
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-08/9ddaf7aa40fe695bd7b229d8b3232802.png" tvg-name="SportStars 4" ,SportStars 4
+http://013tv.com:8080/F24657/f44540b5/304862
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/957f888d2a434d5f6a1526e178dcec47.png" tvg-name="SpoTV" ,SpoTV
+http://013tv.com:8080/F24657/f44540b5/165105
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/035c4b78f75c9bd0f7cfb4f61ebb3146.png" tvg-name="SpoTV 2" ,SpoTV 2
+http://013tv.com:8080/F24657/f44540b5/298506
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="TATV" ,TATV
+http://013tv.com:8080/F24657/f44540b5/166708
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/9397a211ee5003fca0d125a8c2232edd.png" tvg-name="Thrill" ,Thrill
+http://013tv.com:8080/F24657/f44540b5/157580
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/276d4bb9823769badeb7209703d9e83a.png" tvg-name="TV 9 Nusantara" ,TV 9 Nusantara
+http://013tv.com:8080/F24657/f44540b5/162509
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/c670d341a55f851a059f320c0b831037.png" tvg-name="TV Mu" ,TV Mu
+http://013tv.com:8080/F24657/f44540b5/196459
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="TV One" ,TV One
+http://013tv.com:8080/F24657/f44540b5/310084
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-02/47568faeda204bcbbecfe3bac3d286eb.png" tvg-name="TV Tabalong" ,TV Tabalong
+http://013tv.com:8080/F24657/f44540b5/306481
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2026-04/d333d140cb4b1cde09203bfd352772c4.png" tvg-name="TVM 3" ,TVM 3
+http://013tv.com:8080/F24657/f44540b5/309934
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/d8a152836e34ee6141b7efdf3d10da5b.png" tvg-name="TVN" ,TVN
+http://013tv.com:8080/F24657/f44540b5/144886
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/c99306ef4b6afd25b48264fb45e91306.png" tvg-name="TVN Movies" ,TVN Movies
+http://013tv.com:8080/F24657/f44540b5/157596
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/125d62efd4ca9cc3e87364fa41cf6536.png" tvg-name="AFN/Asian Food Network" ,AFN/Asian Food Network
+http://013tv.com:8080/F24657/f44540b5/298503
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/510d06f193e1c004cfdd844488e79ce9.png" tvg-name="Al Wafa Tarim" ,Al Wafa Tarim
+http://013tv.com:8080/F24657/f44540b5/306448
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/c06fb1934479ecc6192471dee8b59a73.png" tvg-name="U Channel" ,U Channel
+http://013tv.com:8080/F24657/f44540b5/162146
+#EXTINF:-1 group-title="Indonesia" tvg-logo="https://s3.i3ns.net:2053/cs/etc/blank-icon.png" tvg-name="UG TV" ,UG TV
+http://013tv.com:8080/F24657/f44540b5/304029
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/e08e2ff4a5f2f8c6b281d41b443aa6e2.jpg" tvg-name="Warner TV" ,Warner TV
+http://013tv.com:8080/F24657/f44540b5/157594
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/f76fea39b72d897674ce2294457a011e.png" tvg-name="Wesal TV" ,Wesal TV
+http://013tv.com:8080/F24657/f44540b5/266813
+#EXTINF:-1 group-title="Indonesia" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/4ffa668fdf208ec522418bd231225c7f.png" tvg-name="Zee Bioskop" ,Zee Bioskop
+http://013tv.com:8080/F24657/f44540b5/157584
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/3fd74de7c7e644f6045b5166879d3a03.png" tvg-name="TVRI Aceh" ,TVRI Aceh
+http://013tv.com:8080/F24657/f44540b5/166694
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/18313e7bc85d4b6ebbfbfb9cd8c446ab.png" tvg-name="TVRI Bali" ,TVRI Bali
+http://013tv.com:8080/F24657/f44540b5/287434
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/3683b046dc9af507f1c52d4bede153be.png" tvg-name="TVRI Bangka Belitung" ,TVRI Bangka Belitung
+http://013tv.com:8080/F24657/f44540b5/166690
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/2b2d21b3a86a3ee175d188c8ad99b1c2.png" tvg-name="TVRI Bengkulu" ,TVRI Bengkulu
+http://013tv.com:8080/F24657/f44540b5/166691
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/d67405ebc2d764f37faa0b4f580ae1a1.png" tvg-name="TVRI DKI Jakarta" ,TVRI DKI Jakarta
+http://013tv.com:8080/F24657/f44540b5/305306
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/b68e2b392340fa6d54907e749989b853.png" tvg-name="TVRI Gorontalo" ,TVRI Gorontalo
+http://013tv.com:8080/F24657/f44540b5/166698
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/c4a6c0c155b07aae5b09255a6095bef1.png" tvg-name="TVRI Jambi" ,TVRI Jambi
+http://013tv.com:8080/F24657/f44540b5/166692
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/08b5a76f2d73ec8289f8454d18a063df.png" tvg-name="TVRI Jawa Barat" ,TVRI Jawa Barat
+http://013tv.com:8080/F24657/f44540b5/166688
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/9207cfb954c8ff99aa7706b771181723.png" tvg-name="TVRI Jawa Timur" ,TVRI Jawa Timur
+http://013tv.com:8080/F24657/f44540b5/276060
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/9eaaf1f3fdadc91781c46818e02a8ad1.png" tvg-name="TVRI Kalimantan Barat" ,TVRI Kalimantan Barat
+http://013tv.com:8080/F24657/f44540b5/166701
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/c8580968b402ba06a05644b23215e743.png" tvg-name="TVRI Kalimantan Selatan" ,TVRI Kalimantan Selatan
+http://013tv.com:8080/F24657/f44540b5/305305
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/4f002dcff1ce6253a4555a3626f85b3d.png" tvg-name="TVRI Kalimantan Tengah" ,TVRI Kalimantan Tengah
+http://013tv.com:8080/F24657/f44540b5/166702
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/bb3dcf171b50be12f0cf9ba6f92d4856.png" tvg-name="TVRI Kalimantan Timur" ,TVRI Kalimantan Timur
+http://013tv.com:8080/F24657/f44540b5/166703
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/fb2cfa53fbd6fb6d20e68a7245ac4bd6.png" tvg-name="TVRI Lampung" ,TVRI Lampung
+http://013tv.com:8080/F24657/f44540b5/166693
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/302e8338424ecc013e3d59dc0d7dc23d.png" tvg-name="TVRI Maluku" ,TVRI Maluku
+http://013tv.com:8080/F24657/f44540b5/305304
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-08/6e912e1e4bc79e0126c798b067a7665e.png" tvg-name="TVRI Nasional" ,TVRI Nasional
+http://013tv.com:8080/F24657/f44540b5/162504
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/3337ecf88119fba1ba8826914b100f37.png" tvg-name="TVRI Nusa Tenggara Barat" ,TVRI Nusa Tenggara Barat
+http://013tv.com:8080/F24657/f44540b5/305303
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/be095cb83306a78445f0b65a300383ee.png" tvg-name="TVRI Nusa Tenggara Timur" ,TVRI Nusa Tenggara Timur
+http://013tv.com:8080/F24657/f44540b5/287441
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/061e309aed32500706a347fc9e0b5fe4.png" tvg-name="TVRI Papua" ,TVRI Papua
+http://013tv.com:8080/F24657/f44540b5/287442
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/6bab30811966b6bfd10963e409029ad5.png" tvg-name="TVRI Sulawesi Barat" ,TVRI Sulawesi Barat
+http://013tv.com:8080/F24657/f44540b5/305300
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-01/c13b7324e131c35d64fc7007c0b153ce.png" tvg-name="TVRI Sulawesi Selatan" ,TVRI Sulawesi Selatan
+http://013tv.com:8080/F24657/f44540b5/166699
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/61239c45ce74d32fdc6946ce1da06e27.png" tvg-name="TVRI Sulawesi Tengah" ,TVRI Sulawesi Tengah
+http://013tv.com:8080/F24657/f44540b5/287445
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/5f5bce3167db39c311e9c3e88d058aee.png" tvg-name="TVRI Sulawesi Tenggara" ,TVRI Sulawesi Tenggara
+http://013tv.com:8080/F24657/f44540b5/287446
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/5e0d438bb2ca3f48357d792c0fdc81b5.png" tvg-name="TVRI Sumatera Barat" ,TVRI Sumatera Barat
+http://013tv.com:8080/F24657/f44540b5/166695
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/7a486990b2123af0bcded609cb431c3a.png" tvg-name="TVRI Sumatera Selatan" ,TVRI Sumatera Selatan
+http://013tv.com:8080/F24657/f44540b5/166697
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/85ad5d2c9c73ea3102243b65bdf49d91.png" tvg-name="TVRI World" ,TVRI World
+http://013tv.com:8080/F24657/f44540b5/295291
+#EXTINF:-1 group-title="TVRI GROUP" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2025-01/2f184802e2b3c8672db32185e50ff616.png" tvg-name="TVRI Yogyakarta" ,TVRI Yogyakarta
+http://013tv.com:8080/F24657/f44540b5/305297
+
+==========================================================================================================================================================================
 #EXTINF:-1 tvg-id="" tvg-name="KARAMBIA 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/577d05bbbff32984817bb5651dc77549.png" group-title="AMBO TV", KARAMBIA 50
 http://portal4k.vip/live/3850625423525950/a5wduc1joo/1965332.ts
 #EXTINF:-1 tvg-id="" tvg-name="KARAMBIA 1" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/577d05bbbff32984817bb5651dc77549.png" group-title="AMBO TV", KARAMBIA 49
